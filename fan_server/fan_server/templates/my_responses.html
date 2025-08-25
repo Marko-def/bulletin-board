@@ -1,0 +1,8 @@
+<h1>Ваши отклики</h1>
+<ul>
+    {% for response in responses %}
+        <li>{{ response.announcement.title }}: {{ response.message }}</li>
+    {% empty %}
+        <li>У вас нет откликов.</li>
+    {% endfor %}
+</ul>
